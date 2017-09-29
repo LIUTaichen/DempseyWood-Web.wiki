@@ -13,4 +13,3 @@
 4. As a manager, I need to view load count records by time period
 5. As a manager, I need to view the live updates of machine activities on a dashboard to gain an overview of the jobsite
 Color the tracks of different vehicles on the map
-5. 
